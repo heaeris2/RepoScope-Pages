@@ -1,15 +1,13 @@
-## RepoScope 每日报告 · 2026-12-02
+## RepoScope 每日报告 · 2026-12-03
 
-收录 48 个公开仓库：可小额试单 10，先验证需求 16，资料不足 14，暂缓商用 8。
+收录 48 个公开仓库：可小额试单 8，先验证需求 16，资料不足 14，暂缓商用 10。
 
 以下是基于公开资料的副业初筛；付费意愿、价格和收益仍需试单验证。
 
 | 仓库 | 副业判断 | 第一种交付方向 |
 | --- | --- | --- |
-| [libracoder/kiri](https://github.com/libracoder/kiri) | 可小额试单 | 项目级开发环境交付 |
 | [janestreet/agent&#95;skills](https://github.com/janestreet/agent_skills) | 可小额试单 | 面向单个代码库的 Agent 工作流包 |
 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | 可小额试单 | 面向单个代码库的 Agent 工作流包 |
-| [expo/exact](https://github.com/expo/exact) | 可小额试单 | 面向单个代码库的 Agent 工作流包 |
 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 可小额试单 | 面向单个代码库的 Agent 工作流包 |
 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | 可小额试单 | 面向单个代码库的 Agent 工作流包 |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | 可小额试单 | 面向单个代码库的 Agent 工作流包 |
@@ -32,25 +30,27 @@
 | [avelino/awesome-go](https://github.com/avelino/awesome-go) | 先验证需求 | 垂直场景的选型清单与监测 |
 | [microsoft/vscode](https://github.com/microsoft/vscode) | 先验证需求 | 细分团队的插件或配置交付 |
 | [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 先验证需求 | 细分团队的插件或配置交付 |
-| [Marvisak/VIctory](https://github.com/Marvisak/VIctory) | 资料不足 | 待确认 |
-| [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | 资料不足 | 待确认 |
 | [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | 资料不足 | 待确认 |
 | [xcl-dev/xcl](https://github.com/xcl-dev/xcl) | 资料不足 | 待确认 |
 | [Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool) | 资料不足 | 待确认 |
 | [deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo) | 资料不足 | 待确认 |
+| [QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver) | 资料不足 | 待确认 |
+| [ProjectLeonida/mandy](https://github.com/ProjectLeonida/mandy) | 资料不足 | 待确认 |
 | [Eynnzerr/TelemetryCleaner](https://github.com/Eynnzerr/TelemetryCleaner) | 资料不足 | 待确认 |
-| [JenkinWoo/sheeridVerify](https://github.com/JenkinWoo/sheeridVerify) | 资料不足 | 待确认 |
 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 资料不足 | 待确认 |
+| [JenkinWoo/sheeridVerify](https://github.com/JenkinWoo/sheeridVerify) | 资料不足 | 待确认 |
 | [Reukix/Reloc](https://github.com/Reukix/Reloc) | 资料不足 | 待确认 |
+| [tangerineturtle1/NX2navi](https://github.com/tangerineturtle1/NX2navi) | 资料不足 | 待确认 |
 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 资料不足 | 待确认 |
-| [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | 资料不足 | 待确认 |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown) | 资料不足 | 待确认 |
 | [ollama/ollama](https://github.com/ollama/ollama) | 资料不足 | 待确认 |
-| [flutter/flutter](https://github.com/flutter/flutter) | 资料不足 | 待确认 |
 | [Minireel/HGhub](https://github.com/Minireel/HGhub) | 暂缓商用 | 自有素材的备份与归档流程 |
 | [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) | 暂缓商用 | 待确认 |
 | [simplexai-labs/linger](https://github.com/simplexai-labs/linger) | 暂缓商用 | 一项固定业务任务的 Agent 试点 |
 | [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) | 暂缓商用 | 待确认 |
+| [jhaizhou-ops/S2Arm](https://github.com/jhaizhou-ops/S2Arm) | 暂缓商用 | 独立的兼容性测试报告 |
 | [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 暂缓商用 | 面向具体岗位的项目训练 |
 | [torvalds/linux](https://github.com/torvalds/linux) | 暂缓商用 | 限定场景的集成、迁移或性能排查 |
 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | 暂缓商用 | 单流程集成与交接 |
+| [anthropics/skills](https://github.com/anthropics/skills) | 暂缓商用 | 面向单个代码库的 Agent 工作流包 |
 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 暂缓商用 | 一项固定业务任务的 Agent 试点 |
