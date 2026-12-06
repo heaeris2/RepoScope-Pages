@@ -1,6 +1,6 @@
-## RepoScope 每日报告 · 2026-12-05
+## RepoScope 每日报告 · 2026-12-06
 
-收录 48 个公开仓库：可小额试单 6，先验证需求 16，资料不足 16，暂缓商用 10。
+收录 48 个公开仓库：可小额试单 8，先验证需求 16，资料不足 15，暂缓商用 9。
 
 以下是基于公开资料的副业初筛；付费意愿、价格和收益仍需试单验证。
 
@@ -9,11 +9,13 @@
 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | 可小额试单 | 面向单个代码库的 Agent 工作流包 |
 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 可小额试单 | 面向单个代码库的 Agent 工作流包 |
 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | 可小额试单 | 面向单个代码库的 Agent 工作流包 |
+| [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | 可小额试单 | 面向单个代码库的 Agent 工作流包 |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | 可小额试单 | 面向单个代码库的 Agent 工作流包 |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 可小额试单 | 面向单个代码库的 Agent 工作流包 |
 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 可小额试单 | 面向单个代码库的 Agent 工作流包 |
 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 可小额试单 | 授权页面到可用表格的交付 |
-| [huami1314/GestaltX](https://github.com/huami1314/GestaltX) | 先验证需求 | 限定机型的配置诊断与恢复服务 |
 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | 先验证需求 | 一项固定业务任务的 Agent 试点 |
+| [huami1314/GestaltX](https://github.com/huami1314/GestaltX) | 先验证需求 | 限定机型的配置诊断与恢复服务 |
 | [pithings/unkernel](https://github.com/pithings/unkernel) | 先验证需求 | 限定场景的集成、迁移或性能排查 |
 | [XinaTian/MROffice](https://github.com/XinaTian/MROffice) | 先验证需求 | 一项固定业务任务的 Agent 试点 |
 | [RMvdesi/obsidian-prism](https://github.com/RMvdesi/obsidian-prism) | 先验证需求 | 细分团队的插件或配置交付 |
@@ -39,18 +41,16 @@
 | [Reukix/Reloc](https://github.com/Reukix/Reloc) | 资料不足 | 待确认 |
 | [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | 资料不足 | 待确认 |
 | [gary23w/f-ck&#95;data&#95;brokers](https://github.com/gary23w/f-ck_data_brokers) | 资料不足 | 待确认 |
-| [tangerineturtle1/NX2navi](https://github.com/tangerineturtle1/NX2navi) | 资料不足 | 待确认 |
+| [ZiChuanLan/freebie-radar](https://github.com/ZiChuanLan/freebie-radar) | 资料不足 | 待确认 |
 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 资料不足 | 待确认 |
 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | 资料不足 | 待确认 |
 | [ollama/ollama](https://github.com/ollama/ollama) | 资料不足 | 待确认 |
-| [flutter/flutter](https://github.com/flutter/flutter) | 资料不足 | 待确认 |
 | [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) | 暂缓商用 | 待确认 |
 | [simplexai-labs/linger](https://github.com/simplexai-labs/linger) | 暂缓商用 | 一项固定业务任务的 Agent 试点 |
 | [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) | 暂缓商用 | 待确认 |
-| [jhaizhou-ops/S2Arm](https://github.com/jhaizhou-ops/S2Arm) | 暂缓商用 | 独立的兼容性测试报告 |
 | [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 暂缓商用 | 面向具体岗位的项目训练 |
 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 暂缓商用 | 垂直场景的选型清单与监测 |
+| [vinta/awesome-python](https://github.com/vinta/awesome-python) | 暂缓商用 | 垂直场景的选型清单与监测 |
 | [torvalds/linux](https://github.com/torvalds/linux) | 暂缓商用 | 限定场景的集成、迁移或性能排查 |
 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | 暂缓商用 | 单流程集成与交接 |
 | [anthropics/skills](https://github.com/anthropics/skills) | 暂缓商用 | 面向单个代码库的 Agent 工作流包 |
-| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 暂缓商用 | 一项固定业务任务的 Agent 试点 |
