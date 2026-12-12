@@ -1,6 +1,6 @@
 ## RepoScope 每日报告 · 2026-12-12
 
-收录 48 个公开仓库：可小额试单 11，先验证需求 15，资料不足 14，暂缓商用 8。
+收录 48 个公开仓库：可小额试单 11，先验证需求 15，资料不足 15，暂缓商用 7。
 
 以下是基于公开资料的副业初筛；付费意愿、价格和收益仍需试单验证。
 
@@ -33,20 +33,20 @@
 | [avelino/awesome-go](https://github.com/avelino/awesome-go) | 先验证需求 | 垂直场景的选型清单与监测 |
 | [microsoft/vscode](https://github.com/microsoft/vscode) | 先验证需求 | 细分团队的插件或配置交付 |
 | [larpcity/larp](https://github.com/larpcity/larp) | 资料不足 | 待确认 |
+| [tiann/iDroid](https://github.com/tiann/iDroid) | 资料不足 | 待确认 |
 | [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) | 资料不足 | 待确认 |
 | [Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool) | 资料不足 | 待确认 |
-| [tiann/iDroid](https://github.com/tiann/iDroid) | 资料不足 | 待确认 |
 | [krisgfx9/Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) | 资料不足 | 待确认 |
 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | 资料不足 | 待确认 |
 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 资料不足 | 待确认 |
 | [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | 资料不足 | 待确认 |
 | [deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo) | 资料不足 | 待确认 |
+| [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | 资料不足 | 待确认 |
 | [ZiChuanLan/freebie-radar](https://github.com/ZiChuanLan/freebie-radar) | 资料不足 | 待确认 |
 | [gary23w/f-ck&#95;data&#95;brokers](https://github.com/gary23w/f-ck_data_brokers) | 资料不足 | 待确认 |
 | [Reukix/Reloc](https://github.com/Reukix/Reloc) | 资料不足 | 待确认 |
 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 资料不足 | 待确认 |
 | [obra/superpowers](https://github.com/obra/superpowers) | 资料不足 | 待确认 |
-| [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) | 暂缓商用 | 待确认 |
 | [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) | 暂缓商用 | 待确认 |
 | [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 暂缓商用 | 面向具体岗位的项目训练 |
 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 暂缓商用 | 垂直场景的选型清单与监测 |
